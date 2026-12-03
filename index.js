@@ -8,7 +8,7 @@ async function Parser() {
   });
   const page = await browser.newPage();
 
-  await page.goto("https://www.npmjs.com/search?q=parser", {
+  await page.goto("ВАШ URL", {
     waitUntil: "networkidle2",
   });
 
