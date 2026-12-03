@@ -1,0 +1,1 @@
+Subtitle & URL Parser — Developed a web parser using Node.js, Puppeteer and Puppeteer Core to automatically extract subtitles and their corresponding URLs. Packaged as an executable (.exe) application with support for background execution, automatic startup and process monitoring.
